@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.3](https://github.com/Lendable/sloth/compare/1.2.2...1.2.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **sec-auto:** Aikido Fix 1 critical issue in vite and 56 other issues ([#169](https://github.com/Lendable/sloth/issues/169)) ([ae892ad](https://github.com/Lendable/sloth/commit/ae892ad8fb884cf98bbaf715e0bc76af6b95e72a))
+
 ## [1.2.2](https://github.com/Lendable/sloth/compare/1.2.1...1.2.2) (2026-11-02)
 
 
